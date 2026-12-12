@@ -1,15 +1,17 @@
-# Dutch Lab v1.6 — iPhone / GitHub Pages
+# Dutch Lab 1.8
 
-This is the public application shell derived from the user-tested desktop v1.6. It does not contain the personal course text or visual page pack. The full course has 2,168 vocabulary items, 1,329 verbs, 576 listening sentences, 46 grammar topics, 466 grammar questions, and 1,492 searchable source sections.
+A1–B1.3 Dutch study studio. All core learning data is bundled. No account or API is required.
 
-## Install
-1. Extract the ZIP. Upload the nine files at the ZIP root to the root of a GitHub repository (e.g. dutch-lab). Commit. If updating, overwrite existing shell files. Do not upload private course JSON, backup, desktop HTML, or visual source JSON.
-2. In GitHub Settings → Pages, choose Deploy from a branch, main, / (root), Save. Open the published HTTPS address in Safari on iPhone.
-3. Share → Add to Home Screen; enable Open as Web App if offered. Open from the new home-screen icon BEFORE importing your private data.
-4. Save DutchLab_Course_B1_v1.6.json in Files on iPhone. In the installed app go to Resources, choose the JSON, leave Merge unchecked for a clean import, and tap Import selected course pack. Alternatively, restore a complete backup exported from desktop v1.6 through Settings to transfer progress as well. Back up previous iPhone progress before replacing a course or restoring a backup.
-5. Find a word → Check library. Expected v1.6: 2168, missing v1.6 records: 0. Test: doorzettingsvermogen. The starter library alone is not the full course. 
-6. Settings → choose Dutch voice, preferably Belgian Dutch, and Test audio. Check volume and silent mode.
+## Install / update
+1. Back up your study history from Settings in the old app.
+2. Extract this ZIP and upload all nine files to the root of your existing GitHub Pages repository (replace previous versions).
+3. Enable GitHub Pages from main / root if not enabled already. Open the published HTTPS address in Safari. Use Share → Add to Home Screen.
+4. Open the app and check Settings or the Find a word library check: version 1.8. Existing progress on the same origin should remain. If it does not, restore your backup.
+5. Test audio. Available voices depend on the device.
 
-Optional: load DutchLab_Source_Pages_v1.4.json through Grammar → Original pages. The 249 images are kept in memory for the session, not permanently stored. The course JSON already contains the searchable text index.
+The full library is included, so importing a JSON is optional. Add future learning packs through Resources; select Keep my existing additions. Backups and personal additions stay local. Keep your backups private. Only distribute learning content you have permission to share.
 
-The app stores course and study progress locally. Export backups regularly. Actual iPhone speech, storage and offline behavior require device testing. Screenshot-only terms may still lack individual vocabulary entries. No paid API is required.
+## Offline
+The service worker caches the app after the first successful online load. Speech synthesis depends on installed voices.
+
+Version 1.8: dark violet theme, expanded vocabulary, plural and verb-form search, grammar and exercise search, and paginated vocabulary results.
